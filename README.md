@@ -1,6 +1,6 @@
 # Hi, I'm Oshini Bandara 👩🏻‍💻
 
-So this is my once upon a time ✨
+
 
 ## 👩‍💻 About Me 
 - 🎓 Computer Engineering Undergraduate 
